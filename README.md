@@ -1,5 +1,9 @@
 # ✈️ Air Passenger Analysis Dashboard – Power BI
 
+## 📸 Dashboard Preview
+
+![Air Passenger Analysis Dashboard](Screenshots/Air_Passenger_Dashboard.png)
+
 ## 📌 Project Overview
 
 The **Air Passenger Analysis Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI to analyse airline operational and financial performance.
