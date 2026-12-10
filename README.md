@@ -2,7 +2,7 @@
 
 ## 📸 Dashboard Preview
 
-![Air Passenger Analysis Dashboard](Project image.png)
+![Air Passenger JB Project](Project%20image.png)
 
 ## 📌 Project Overview
 
