@@ -2,7 +2,7 @@
 
 ## 📸 Dashboard Preview
 
-![Air Passenger Analysis Dashboard](Screenshots/Air_Passenger_Dashboard.png)
+![Air Passenger Analysis Dashboard](Project image.png)
 
 ## 📌 Project Overview
 
